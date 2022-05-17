@@ -10,3 +10,6 @@ https://ukiito.com/how-to-make-rails-table/
 
 ### テーブルを構成するコマンド
 `rails db:migrate`
+
+### カラム追加（マイグレーションファイルの作成。作成後db:migrate必須）
+`rails generate migration AddTitleToPosts title:string`
