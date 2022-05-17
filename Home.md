@@ -15,5 +15,10 @@ https://ukiito.com/how-to-make-rails-table/
 `rails g migration Add<カラム名>To<テーブル名> <カラム名>:<型>`
 `rails generate migration AddTitleToPosts title:string`
 
-##CSSプリコンパイル（本番環境でやるらしい）
+## コントローラ（Viewも）作成
+`rails g controller コントローラ名 アクション名`
+
+`rails g controller book new`
+
+## CSSプリコンパイル（本番環境でやるらしい）
 `rake assets:precompile:all`
