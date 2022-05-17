@@ -7,3 +7,6 @@ https://ukiito.com/how-to-make-rails-table/
 
 ### 複数カラムを持ったテーブルの作成
 `rails g model User name:string age:integer gender:string hometown:string`
+
+### テーブルを構成するコマンド
+`rails db:migrate`
