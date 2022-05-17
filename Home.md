@@ -12,4 +12,5 @@ https://ukiito.com/how-to-make-rails-table/
 `rails db:migrate`
 
 ### カラム追加（マイグレーションファイルの作成。作成後db:migrate必須）
+`rails g migration Add<カラム名>To<テーブル名> <カラム名>:<型>`
 `rails generate migration AddTitleToPosts title:string`
