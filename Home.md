@@ -22,3 +22,8 @@ https://ukiito.com/how-to-make-rails-table/
 
 ## CSSプリコンパイル（本番環境でやるらしい）
 `rake assets:precompile:all`
+
+
+
+## ログイン機能参考
+https://qiita.com/d0ne1s/items/7c4d2be3f53e34a9dec7
