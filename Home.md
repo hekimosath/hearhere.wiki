@@ -23,7 +23,7 @@ https://ukiito.com/how-to-make-rails-table/
 ## CSSプリコンパイル（本番環境でやるらしい）
 `rake assets:precompile:all`
 
-##変数の確認
+## 変数の確認
 `debug 変数`
 
 
