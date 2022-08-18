@@ -26,6 +26,9 @@ https://ukiito.com/how-to-make-rails-table/
 ## 変数の確認
 `debug 変数`
 
+## formをAJAX送信させたくないとき
+https://qiita.com/kenya-112163/items/92083cd3f24b841723ff
+
 
 ## ログイン機能参考
 https://qiita.com/d0ne1s/items/7c4d2be3f53e34a9dec7
